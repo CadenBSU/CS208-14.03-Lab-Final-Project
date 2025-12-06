@@ -2,6 +2,27 @@ doctype html
 html
   head
     title= title
+    link(rel='preconnect', href='https://fonts.googleapis.com')
+    link(rel='preconnect', href='https://fonts.gstatic.com', crossorigin)
+    link(href='https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap', rel='stylesheet')
     link(rel='stylesheet', href='/stylesheets/style.css')
   body
+    header.navbar
+      .navbar-container
+        a(href='/')
+          .logo
+            img(src='/images/logo.png', alt='Downtown Donuts Logo')
+        nav.nav-menu
+          ul
+            li
+              a(href='/') HOME
+            li
+              a(href='/about') ABOUT
+            li
+              a(href='/menu') MENU
+            li
+              a(href='/order') ORDER
+            li
+              a(href='/comments') COMMENTS
+
     block content

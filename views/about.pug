@@ -1,0 +1,14 @@
+extends layout
+
+block content
+  section.landing.sub
+    .landing-content
+      h1 About Us
+
+  section.information
+    .information-container
+      .information-text
+        p.paragraph= generateText(1, 100)
+        br
+        h2 History
+        p.paragraph= generateText(2, 150)
